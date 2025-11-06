@@ -1,0 +1,15 @@
+1.
+name : Tesla Model 3	
+colour : White	
+feature : Autopilot (self-driving assist)
+
+2.
+name : BMW X5	
+colour : Black	
+feature : Panoramic sunroof
+
+3.
+name : Hyundai i20
+colour : Red	
+feature : Touchscreen infotainment system
+
